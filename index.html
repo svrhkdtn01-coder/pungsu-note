@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FAF7F2">
+<title>풍수인테리어 노트 · 풍수 배치 정리 허브</title>
+<meta name="description" content="@pung_su__112 풍수인테리어 노트 — 침대·책상·소파·거울 가구배치 정리 허브 (EP.01~04)">
+<style>
+:root{
+  --bg:#FAF7F2;
+  --paper:#FFFDF9;
+  --paper-2:#F5EFE5;
+  --ink:#22302A;
+  --ink-soft:#4C574F;
+  --green:#1F4536;
+  --green-2:#2E5C49;
+  --green-tint:#E7EFE9;
+  --wood:#B08968;
+  --wood-soft:#EADCC9;
+  --wood-tint:#F6EEE2;
+  --line:#E7DFD2;
+  --muted:#857A6C;
+  --red:#9E4A32;
+  --red-tint:#FAECE5;
+  --radius:18px;
+  --font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","맑은 고딕",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:#EFEAE1;
+  color:var(--ink);
+  font-family:var(--font);
+  font-size:15px;
+  line-height:1.68;
+  letter-spacing:-0.01em;
+  word-break:keep-all;
+  overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+button{font:inherit;color:inherit;letter-spacing:inherit}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--wood);outline-offset:2px;border-radius:8px}
+
+.app{
+  max-width:480px;
+  margin:0 auto;
+  min-height:100vh;
+  background:var(--bg);
+  position:relative;
+  box-shadow:0 0 40px rgba(31,69,54,.08);
+  padding-bottom:28px;
+  overflow-x:clip;
+}
+
+/* ── 상단 헤더 ── */
+.disclosure{
+  margin:0;
+  padding:9px 16px;
+  background:var(--green);
+  color:#F3EFE6;
+  font-size:11.5px;
+  line-height:1.45;
+  letter-spacing:0;
+  text-align:center;
+}
+.hero-head{
+  padding:22px 20px 16px;
+  background:
+    radial-gradient(120% 90% at 100% 0%, rgba(176,137,104,.14), transparent 55%),
+    linear-gradient(180deg, #FBF8F3 0%, var(--bg) 100%);
+}
+.brand{display:flex;align-items:center;gap:14px}
+.brand-avatar{
+  width:64px;height:64px;flex:0 0 64px;border-radius:50%;
+  object-fit:cover;
+  border:2px solid var(--wood);
+  box-shadow:0 0 0 3px var(--paper), 0 6px 16px rgba(31,69,54,.16);
+  background:var(--wood-tint);
+}
+.brand-text{min-width:0}
+.brand-handle{
+  margin:0;
+  font-size:12px;font-weight:600;color:var(--wood);
+  letter-spacing:.04em;
+}
+.brand-title{
+  margin:2px 0 0;
+  font-size:21px;font-weight:800;line-height:1.28;
+  color:var(--green);letter-spacing:-0.03em;
+}
+.brand-desc{
+  margin:9px 0 0;
+  font-size:13.5px;color:var(--ink-soft);line-height:1.6;
+}
+
+/* ── 탭 네비게이션 ── */
+.tabbar{
+  position:sticky;top:0;z-index:20;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:6px;
+  padding:10px 12px;
+  background:rgba(250,247,242,.93);
+  -webkit-backdrop-filter:saturate(160%) blur(10px);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+}
+.tab{
+  appearance:none;border:1px solid transparent;background:transparent;
+  border-radius:12px;padding:8px 4px 7px;min-height:56px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
+  cursor:pointer;color:var(--muted);
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.tab .ep{font-size:10.5px;font-weight:700;letter-spacing:.05em;line-height:1.2}
+.tab .nm{font-size:13.5px;font-weight:700;line-height:1.3;color:var(--ink-soft)}
+.tab .st{font-size:9.5px;line-height:1.3;color:var(--wood);font-weight:600}
+.tab[aria-selected="true"]{
+  background:var(--green);color:#F3EFE6;border-color:var(--green);
+  box-shadow:0 4px 12px rgba(31,69,54,.22);
+}
+.tab[aria-selected="true"] .nm{color:#fff}
+.tab[aria-selected="true"] .st{color:#D9C7A9}
+.tab[aria-selected="true"] .ep{color:#D9C7A9}
+.tab:not([aria-selected="true"]):active{background:var(--wood-tint)}
+
+/* ── 본문 패널 ── */
+.panel{padding:18px 16px 8px;animation:fade .22s ease}
+.panel[hidden]{display:none}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+.ep-head{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin:0 2px 12px}
+.eyebrow{margin:0;font-size:11px;font-weight:700;color:var(--wood);letter-spacing:.12em}
+.ep-title{margin:3px 0 0;font-size:20px;font-weight:800;line-height:1.3;color:var(--green);letter-spacing:-0.03em}
+.pill{
+  flex:0 0 auto;display:inline-flex;align-items:center;gap:4px;
+  font-size:11px;font-weight:700;line-height:1;padding:6px 10px;border-radius:999px;
+  white-space:nowrap;
+}
+.pill.done{background:var(--green-tint);color:var(--green);border:1px solid #CFE0D3}
+.pill.wip{background:var(--wood-tint);color:#8A6546;border:1px solid var(--wood-soft)}
+
+.card{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:16px;
+  margin-bottom:14px;
+  box-shadow:0 1px 0 rgba(31,69,54,.03), 0 8px 22px -18px rgba(31,69,54,.28);
+}
+.card-title{margin:0;font-size:16.5px;font-weight:800;color:var(--green);letter-spacing:-0.02em;line-height:1.4}
+.card-sub{margin:4px 0 0;font-size:12.5px;color:var(--muted);line-height:1.55}
+.sec-label{
+  display:flex;align-items:center;gap:8px;
+  margin:22px 2px 10px;
+  font-size:13px;font-weight:800;color:var(--green);letter-spacing:.01em;
+}
+.sec-label::before{content:"";width:4px;height:14px;border-radius:2px;background:var(--wood)}
+.sec-label small{font-weight:600;color:var(--muted);font-size:11.5px;margin-left:auto;letter-spacing:0}
+
+/* ── EP.01 훅 이미지 ── */
+.hook{
+  position:relative;margin:0 0 14px;border-radius:var(--radius);overflow:hidden;
+  background:#E9E1D4;
+  box-shadow:0 14px 30px -22px rgba(31,69,54,.45);
+}
+.hook img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 66%}
+.hook::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg, rgba(18,30,24,.34) 0%, rgba(18,30,24,0) 26%, rgba(18,30,24,0) 52%, rgba(18,30,24,.78) 100%);
+}
+.hook-top{position:absolute;top:12px;left:12px;z-index:2;display:flex;gap:6px;flex-wrap:wrap}
+.hook-chip{
+  font-size:11px;font-weight:700;padding:5px 10px;border-radius:999px;
+  background:rgba(255,253,249,.9);color:var(--green);
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+}
+.hook-chip.ghost{background:rgba(31,69,54,.72);color:#F3EFE6}
+.hook-cap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:16px 16px 15px;color:#fff}
+.hook-cap h2{margin:0;font-size:20px;font-weight:800;line-height:1.36;letter-spacing:-0.03em;text-shadow:0 1px 10px rgba(0,0,0,.35)}
+.hook-cap p{margin:5px 0 0;font-size:12.5px;color:rgba(255,255,255,.9);line-height:1.5}
+
+/* ── X/O 비교 ── */
+.compare{margin:0}
+.seg{
+  display:grid;grid-template-columns:1fr 1fr;gap:5px;
+  padding:5px;border-radius:14px;background:var(--paper-2);border:1px solid var(--line);
+}
+.seg-btn{
+  appearance:none;border:0;background:transparent;border-radius:10px;
+  min-height:46px;padding:8px 6px;cursor:pointer;
+  font-size:12.5px;font-weight:700;line-height:1.3;color:var(--ink-soft);
+  display:flex;align-items:center;justify-content:center;gap:5px;text-align:center;
+  transition:background .18s ease,color .18s ease,box-shadow .18s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.seg-btn .mark{font-size:13px;font-weight:800;line-height:1}
+.seg-btn.x[aria-selected="true"]{background:var(--red);color:#fff;box-shadow:0 4px 10px -4px rgba(158,74,50,.55)}
+.seg-btn.o[aria-selected="true"]{background:var(--green);color:#fff;box-shadow:0 4px 10px -4px rgba(31,69,54,.55)}
+
+.cmp-stage{
+  position:relative;margin:12px 0 0;border-radius:16px;overflow:hidden;
+  aspect-ratio:2/3;background:linear-gradient(180deg,#F3EDE3,#EBE2D4);
+  border:1px solid var(--line);
+}
+.cmp-img{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;
+  opacity:0;transition:opacity .28s ease;
+}
+.cmp-stage[data-view="x"] .cmp-img.x,
+.cmp-stage[data-view="o"] .cmp-img.o{opacity:1}
+.cmp-tag{
+  position:absolute;top:12px;left:12px;z-index:2;
+  font-size:11.5px;font-weight:800;padding:6px 11px;border-radius:999px;line-height:1;
+  box-shadow:0 4px 12px -6px rgba(0,0,0,.35);
+  opacity:0;transition:opacity .28s ease;
+}
+.cmp-tag.x{background:var(--red);color:#fff}
+.cmp-tag.o{background:var(--green);color:#fff}
+.cmp-stage[data-view="x"] .cmp-tag.x,
+.cmp-stage[data-view="o"] .cmp-tag.o{opacity:1}
+
+.cmp-cap{
+  margin-top:12px;padding:13px 14px;border-radius:14px;border:1px solid var(--line);
+  background:var(--paper);
+}
+.cmp-cap[hidden]{display:none}
+.cmp-cap.x{background:var(--red-tint);border-color:#F0D6C9}
+.cmp-cap.o{background:var(--green-tint);border-color:#CFE0D3}
+.cmp-cap .k{display:block;font-size:11px;font-weight:800;letter-spacing:.08em;margin-bottom:2px}
+.cmp-cap.x .k{color:var(--red)}
+.cmp-cap.o .k{color:var(--green)}
+.cmp-cap .t{margin:0;font-size:15.5px;font-weight:800;line-height:1.42;letter-spacing:-0.02em}
+.cmp-cap xmp{display:block}
+.cmp-cap .d{margin:5px 0 0;font-size:13px;color:var(--ink-soft);line-height:1.62}
+.cmp-note{margin:9px 2px 0;font-size:11.5px;color:var(--muted);line-height:1.55}
+
+/* ── 제작 중 와이어프레임 ── */
+.wire{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.wire-box{
+  position:relative;border:1.5px dashed #CDBBA2;border-radius:14px;
+  background:
+    repeating-linear-gradient(135deg, rgba(176,137,104,.06) 0 10px, rgba(176,137,104,0) 10px 20px),
+    var(--paper-2);
+  aspect-ratio:3/4;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;
+  padding:10px;text-align:center;color:#8E7A62;
+}
+.wire-box .wmark{font-size:20px;font-weight:800;line-height:1;opacity:.55}
+.wire-box .wt{font-size:12.5px;font-weight:700;line-height:1.35;color:#6E5C48}
+.wire-box .ws{font-size:10.5px;line-height:1.4;color:#9A8870}
+.wire-box .wchip{position:absolute;top:8px;left:8px;font-size:10px;font-weight:800;padding:4px 8px;border-radius:999px;line-height:1}
+.wire-box.x .wchip{background:var(--red-tint);color:var(--red)}
+.wire-box.o .wchip{background:var(--green-tint);color:var(--green)}
+
+.rowlist{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+.rowlist li{
+  display:flex;gap:10px;padding:11px 12px;border-radius:12px;border:1px solid var(--line);
+  background:var(--paper);font-size:13px;line-height:1.58;
+}
+.rowlist li.x{background:var(--red-tint);border-color:#F0D6C9}
+.rowlist li.o{background:var(--green-tint);border-color:#CFE0D3}
+.rowlist .rmark{
+  flex:0 0 22px;height:22px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:800;color:#fff;margin-top:1px;
+}
+.rowlist li.x .rmark{background:var(--red)}
+.rowlist li.o .rmark{background:var(--green)}
+.rowlist b{display:block;font-weight:800;font-size:13.5px;color:var(--ink);line-height:1.45}
+.rowlist span{color:var(--ink-soft)}
+
+/* ── 체크리스트 ── */
+.chk-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.chk-count{font-size:13px;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.chk-count b{color:var(--green);font-size:16px;font-weight:800}
+.progress{height:6px;border-radius:999px;background:var(--paper-2);margin:11px 0 12px;overflow:hidden;border:1px solid var(--line)}
+.progress i{display:block;height:100%;width:0%;border-radius:999px;background:linear-gradient(90deg,var(--wood),var(--green));transition:width .25s ease}
+.checklist{display:grid;gap:8px}
+.chk{
+  appearance:none;width:100%;text-align:left;cursor:pointer;
+  display:flex;align-items:flex-start;gap:11px;
+  padding:12px 13px;min-height:50px;
+  border-radius:12px;border:1px solid var(--line);background:var(--paper);
+  font-size:13.5px;line-height:1.55;color:var(--ink);
+  transition:background .16s ease,border-color .16s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.chk:active{background:var(--wood-tint)}
+.chk .box{
+  flex:0 0 22px;width:22px;height:22px;border-radius:7px;
+  border:1.5px solid #C9B79F;background:#fff;position:relative;margin-top:1px;
+  transition:background .16s ease,border-color .16s ease;
+}
+.chk .box::after{
+  content:"";position:absolute;left:6px;top:2px;width:7px;height:12px;
+  border:solid #fff;border-width:0 2.2px 2.2px 0;transform:rotate(42deg) scale(.4);
+  opacity:0;transition:opacity .14s ease,transform .14s ease;
+}
+.chk[aria-pressed="true"]{background:var(--green-tint);border-color:#CFE0D3}
+.chk[aria-pressed="true"] .box{background:var(--green);border-color:var(--green)}
+.chk[aria-pressed="true"] .box::after{opacity:1;transform:rotate(42deg) scale(1)}
+.chk[aria-pressed="true"] .txt{color:var(--ink-soft)}
+.chk-hint{margin:9px 2px 0;font-size:11.5px;color:var(--muted);line-height:1.5}
+
+/* ── 추천템 ── */
+.shop{display:grid;gap:11px}
+.item{
+  display:flex;flex-direction:column;gap:0;
+  background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:14px 14px 13px;
+  box-shadow:0 8px 22px -20px rgba(31,69,54,.35);
+}
+.item-top{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.item-no{
+  flex:0 0 24px;width:24px;height:24px;border-radius:50%;
+  background:var(--wood-tint);border:1px solid var(--wood-soft);color:#8A6546;
+  display:inline-flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:800;line-height:1;
+}
+.item-role{font-size:11px;font-weight:700;color:var(--wood);letter-spacing:.02em}
+.item-name{margin:0;font-size:14.5px;font-weight:800;line-height:1.45;color:var(--ink);letter-spacing:-0.02em}
+.item-why{margin:4px 0 0;font-size:12.5px;color:var(--ink-soft);line-height:1.58}
+.item-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:11px}
+.item-price{font-size:16px;font-weight:800;color:var(--green);letter-spacing:-0.01em;white-space:nowrap}
+.item-price small{font-size:11px;font-weight:600;color:var(--muted);margin-left:2px}
+.btn-buy{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  min-height:44px;padding:10px 16px;border-radius:12px;
+  background:var(--green);color:#fff;text-decoration:none;
+  font-size:13px;font-weight:800;letter-spacing:-0.01em;
+  box-shadow:0 6px 14px -8px rgba(31,69,54,.7);
+  transition:transform .12s ease,background .16s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.btn-buy:active{transform:scale(.98);background:var(--green-2)}
+.btn-buy.soon{
+  background:var(--paper-2);color:#9A8870;border:1px dashed #CDBBA2;box-shadow:none;cursor:default;
+}
+.item .btn-buy{flex:0 0 auto}
+.item-foot .price-note{margin:0;font-size:11px;color:var(--muted);line-height:1.45}
+
+.fine{margin:10px 2px 0;font-size:11px;color:var(--muted);line-height:1.6}
+.fine strong{font-weight:700;color:#6E6154}
+
+/* 버튼 (릴스) */
+.btn-wide{
+  display:flex;align-items:center;justify-content:center;gap:8px;width:100%;
+  min-height:50px;padding:12px 16px;border-radius:14px;
+  background:var(--green);color:#fff;text-decoration:none;
+  font-size:14.5px;font-weight:800;letter-spacing:-0.01em;
+  box-shadow:0 10px 22px -14px rgba(31,69,54,.8);
+  transition:transform .12s ease,background .16s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.btn-wide:active{transform:scale(.99);background:var(--green-2)}
+.btn-wide .arr{font-size:15px;line-height:1}
+.btn-wide .ig{
+  font-size:11px;font-weight:600;color:#CBDCCF;margin-left:2px;
+}
+.soon-banner{
+  display:flex;align-items:flex-start;gap:10px;
+  padding:13px 14px;border-radius:14px;
+  background:var(--wood-tint);border:1px solid var(--wood-soft);
+  font-size:12.5px;color:#6E5C48;line-height:1.6;
+}
+.soon-banner .dot{flex:0 0 8px;width:8px;height:8px;border-radius:50%;background:var(--wood);margin-top:6px}
+
+/* ── 푸터 ── */
+.footer{
+  margin:26px 16px 0;padding:20px 16px 22px;
+  border-top:1px solid var(--line);
+  text-align:center;
+}
+.footer .f-brand{
+  display:inline-flex;align-items:center;gap:8px;text-decoration:none;
+  color:var(--green);font-size:13.5px;font-weight:800;letter-spacing:-0.01em;
+  min-height:44px;padding:6px 10px;border-radius:10px;
+}
+.footer .f-brand img{width:24px;height:24px;border-radius:50%;border:1px solid var(--wood)}
+.footer p{margin:10px 0 0;font-size:11px;color:var(--muted);line-height:1.65}
+.footer p.strong{color:#6E6154;font-weight:600;font-size:11.5px}
+.footer .copy{margin-top:14px;font-size:10.5px;letter-spacing:.04em;color:#A79A88}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+}
+@media (max-width:359px){
+  .brand-title{font-size:19px}
+  .tab .nm{font-size:12.5px}
+  .item-foot{flex-wrap:wrap}
+  .item .btn-buy{width:100%}
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <p class="disclosure">※ 일부 링크는 쿠팡 파트너스 제휴 링크를 포함하고 있습니다.</p>
+
+  <header class="hero-head">
+    <div class="brand">
+      <img class="brand-avatar" src="img/profile.jpg" width="64" height="64" alt="@pung_su__112 프로필 — 놋쇠 나침반">
+      <div class="brand-text">
+        <p class="brand-handle">@pung_su__112</p>
+        <h1 class="brand-title">풍수인테리어 노트</h1>
+      </div>
+    </div>
+    <p class="brand-desc">문·동선·시야로 읽는 우리 집 가구 배치 노트.<br>침실부터 책상·소파·거울까지, 편안한 자리를 함께 찾아요.</p>
+  </header>
+
+  <nav class="tabbar" role="tablist" aria-label="에피소드 선택">
+    <button class="tab" id="tab-ep01" role="tab" aria-selected="true" aria-controls="panel-ep01" data-tab="ep01" type="button">
+      <span class="ep">EP.01</span><span class="nm">침대</span><span class="st">완성본</span>
+    </button>
+    <button class="tab" id="tab-ep02" role="tab" aria-selected="false" aria-controls="panel-ep02" data-tab="ep02" type="button" tabindex="-1">
+      <span class="ep">EP.02</span><span class="nm">책상</span><span class="st">제작 중</span>
+    </button>
+    <button class="tab" id="tab-ep03" role="tab" aria-selected="false" aria-controls="panel-ep03" data-tab="ep03" type="button" tabindex="-1">
+      <span class="ep">EP.03</span><span class="nm">소파</span><span class="st">제작 중</span>
+    </button>
+    <button class="tab" id="tab-ep04" role="tab" aria-selected="false" aria-controls="panel-ep04" data-tab="ep04" type="button" tabindex="-1">
+      <span class="ep">EP.04</span><span class="nm">거울</span><span class="st">제작 중</span>
+    </button>
+  </nav>
+
+  <main>
+  <!-- ═══════════════ EP.01 침대 ═══════════════ -->
+  <section class="panel" id="panel-ep01" role="tabpanel" aria-labelledby="tab-ep01" data-panel="ep01">
+    <div class="ep-head">
+      <div>
+        <p class="eyebrow">EP.01 · 침실</p>
+        <h2 class="ep-title">침대, 어디에 두셨나요?</h2>
+      </div>
+      <span class="pill done">✓ 완성본</span>
+    </div>
+
+    <figure class="hook">
+      <img src="img/ep01_hook.jpg" width="720" height="1280" alt="문을 열면 침대 발끝이 문과 정면 일직선으로 놓인 침실">
+      <div class="hook-top">
+        <span class="hook-chip ghost">풍수인테리어 노트 · EP.01</span>
+      </div>
+      <figcaption class="hook-cap">
+        <h2>침대 여기 두면<br>잠도 기운도 샙니다</h2>
+        <p>문과 일직선? 대각선? 3D 투시도로 비교해 봐요</p>
+      </figcaption>
+    </figure>
+
+    <div class="card compare" data-compare>
+      <h3 class="card-title">✕ vs ✓ 배치, 어느 쪽인가요?</h3>
+      <p class="card-sub">버튼을 눌러 두 배치를 바꿔 볼 수 있어요.</p>
+
+      <div class="seg" role="tablist" aria-label="침대 배치 비교 선택" style="margin-top:12px">
+        <button class="seg-btn x" role="tab" type="button" data-view="x" aria-selected="true"><span class="mark">✕</span>문 정면 일직선</button>
+        <button class="seg-btn o" role="tab" type="button" data-view="o" aria-selected="false"><span class="mark">✓</span>문과 대각선 · 벽면 지지</button>
+      </div>
+
+      <div class="cmp-stage" data-view="x">
+        <span class="cmp-tag x">✕ 나쁜 배치</span>
+        <span class="cmp-tag o">✓ 좋은 배치</span>
+        <img class="cmp-img x" src="img/ep01_bed_x.jpg" width="720" height="1101" alt="3D 투시도 — 문과 침대가 정면으로 마주 보는 배치">
+        <img class="cmp-img o" src="img/ep01_bed_o.jpg" width="720" height="1114" alt="3D 투시도 — 침대 헤드보드를 벽에 붙이고 문과 대각선으로 놓은 배치">
+      </div>
+
+      <div class="cmp-cap x" data-cap="x">
+        <span class="k">✕ 문 정면 일직선</span>
+        <p class="t">문을 열면 침대가 정면에 딱</p>
+        <p class="d">시선·소리·출입 동선이 침대까지 그대로 이어져요. 풍수에서는 피하라고 말하는 자리예요.</p>
+      </div>
+      <div class="cmp-cap o" data-cap="o" hidden>
+        <span class="k">✓ 문과 대각선 · 벽면 지지</span>
+        <p class="t">헤드보드를 벽에 붙이고, 문과는 대각선</p>
+        <p class="d">누워서 문이 보이고, 머리맡은 든든해요. 문 앞 동선도 안 겹치고 바닥도 넓어 보여요.</p>
+      </div>
+      <p class="cmp-note">※ 두 투시도는 배치를 설명하기 위한 예시 이미지로, 실제 방 구조와 가구는 달라요.</p>
+    </div>
+
+    <div class="card chk-card">
+      <div class="chk-head">
+        <h3 class="card-title">우리 집 침대 배치 체크리스트</h3>
+        <span class="chk-count"><b data-count>0</b> / 4</span>
+      </div>
+      <div class="progress" aria-hidden="true"><i data-bar></i></div>
+      <div class="checklist" data-key="ep01">
+        <button class="chk" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="txt">침대 머리맡이 창문이나 허공이 아니라 단단한 벽에 붙어 있나요?</span></button>
+        <button class="chk" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="txt">누웠을 때 방문이 정면이 아니라 대각선 쪽으로 보이나요?</span></button>
+        <button class="chk" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="txt">문을 열었을 때 침대까지 시선과 출입 동선이 바로 이어지지 않나요?</span></button>
+        <button class="chk" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="txt">침대를 옮기기 어렵다면, 파티션·가림막으로 문 쪽 시선을 가렸나요?</span></button>
+      </div>
+      <p class="chk-hint">체크한 내용은 이 기기에 자동 저장돼요.</p>
+    </div>
+
+    <div class="sec-label">EP.01 추천템 3종 <small>배치를 옮길 때 · 못 옮길 때 · 바꾼 뒤</small></div>
+    <div class="shop">
+      <article class="item">
+        <div class="item-top"><span class="item-no">1</span><span class="item-role">침대를 옮길 때</span></div>
+        <h3 class="item-name">스카치 가구이동 슬라이더 카펫·마루용 8입 SP643</h3>
+        <p class="item-why">침대를 대각선 자리로 옮길 때 바닥을 긁지 않고 미끄러뜨리는 패드.</p>
+        <div class="item-foot">
+          <span class="item-price">4,600<small>원</small></span>
+          <a class="btn-buy" href="https://link.coupang.com/a/jT7qg9CVBk" target="_blank" rel="noopener noreferrer">쿠팡에서 보기 <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+      <article class="item">
+        <div class="item-top"><span class="item-no">2</span><span class="item-role">침대를 못 옮긴다면</span></div>
+        <h3 class="item-name">데코뷰 내츄럴 광목 파티션 가림막커튼</h3>
+        <p class="item-why">문 쪽과 침대 사이를 가려 시선만이라도 나누는 가림막.</p>
+        <div class="item-foot">
+          <span class="item-price">24,600<small>원</small></span>
+          <a class="btn-buy" href="https://link.coupang.com/a/jT7rYYSReC" target="_blank" rel="noopener noreferrer">쿠팡에서 보기 <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+      <article class="item">
+        <div class="item-top"><span class="item-no">3</span><span class="item-role">자리를 바꾼 뒤</span></div>
+        <h3 class="item-name">LED 아이방 무드등 실리콘 터치 밝기조절 (아기구름)</h3>
+        <p class="item-why">배치를 정리한 뒤 침실 분위기를 차분하게 다듬는 무드등.</p>
+        <div class="item-foot">
+          <span class="item-price">11,890<small>원</small></span>
+          <a class="btn-buy" href="https://link.coupang.com/a/jT7tN8NBN6" target="_blank" rel="noopener noreferrer">쿠팡에서 보기 <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+    </div>
+    <p class="fine">가격은 변동될 수 있어요(12/30 기준).</p>
+    <p class="fine"><strong>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong></p>
+
+    <div style="margin-top:16px">
+      <a class="btn-wide" href="https://www.instagram.com/reel/Dhkoz-xznnq/" target="_blank" rel="noopener noreferrer"><span class="arr" aria-hidden="true">▶</span> 원본 릴스 보러가기 <span class="ig">@pung_su__112</span></a>
+    </div>
+  </section>
+
+  <!-- ═══════════════ EP.02 책상 ═══════════════ -->
+  <section class="panel" id="panel-ep02" role="tabpanel" aria-labelledby="tab-ep02" data-panel="ep02" hidden>
+    <div class="ep-head">
+      <div>
+        <p class="eyebrow">EP.02 · 서재 · 책상</p>
+        <h2 class="ep-title">책상, 문을 등지고 앉나요?</h2>
+      </div>
+      <span class="pill wip">제작 중</span>
+    </div>
+
+    <div class="card">
+      <h3 class="card-title">책상 뒤가 문이면, 집중이 안 되는 이유</h3>
+      <p class="card-sub">영상·3D 투시도·추천템 링크는 완성되는 대로 이 자리에 연결돼요.</p>
+      <div class="wire" style="margin-top:12px">
+        <div class="wire-box x"><span class="wchip">X</span><span class="wmark">✕</span><span class="wt">문 등짐</span><span class="ws">3D 투시도 자리<br>제작 중</span></div>
+        <div class="wire-box o"><span class="wchip">O</span><span class="wmark">✓</span><span class="wt">벽 등짐 · 문 시야</span><span class="ws">3D 투시도 자리<br>제작 중</span></div>
+      </div>
+      <ul class="rowlist">
+        <li class="x"><span class="rmark" aria-hidden="true">✕</span><div><b>문 등짐 — 책상 뒤가 방문</b><span>등 뒤가 문이거나 빈 공간이면 시선과 출입 동선이 등 뒤로 지나가요.</span></div></li>
+        <li class="o"><span class="rmark" aria-hidden="true">✓</span><div><b>벽 등짐 · 문 시야 확보</b><span>벽을 등지고 앉아, 고개만 돌리면 문이 시야에 들어오는 자리예요.</span></div></li>
+      </ul>
+    </div>
+
+    <div class="card chk-card">
+      <div class="chk-head">
+        <h3 class="card-title">우리 집 책상 배치 체크리스트</h3>
+        <span class="chk-count"><b data-count>0</b> / 4</span>
+      </div>
+      <div class="progress" aria-hidden="true"><i data-bar></i></div>
+      <div class="checklist" data-key="ep02">
+        <button class="chk" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="txt">책상 뒤(등 뒤)가 문이 아니라 벽인가요?</span></button>
+        <button class="chk" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="txt">앉아서 고개만 돌리면 문이 시야에 들어오나요?</span></button>
+        <button class="chk" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="txt">의자를 빼고 일어설 때 문 여는 동선과 겹치지 않나요?</span></button>
+        <button class="chk" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="txt">창문 빛이 모니터 화면에 정면으로 비치지 않나요?</span></button>
+      </div>
+      <p class="chk-hint">체크한 내용은 이 기기에 자동 저장돼요.</p>
+    </div>
+
+    <div class="sec-label">EP.02 추천템 후보 3종 <small>링크 발급 예정</small></div>
+    <div class="shop">
+      <article class="item">
+        <div class="item-top"><span class="item-no">1</span><span class="item-role">눈높이 맞추기</span></div>
+        <h3 class="item-name">모니터 받침대</h3>
+        <p class="item-why">화면을 눈높이에 맞춰 목을 덜 숙이게 하는 받침대.</p>
+        <div class="item-foot"><span class="item-price" style="color:#9A8870">가격 확인 전</span><span class="btn-buy soon">발급 예정</span></div>
+      </article>
+      <article class="item">
+        <div class="item-top"><span class="item-no">2</span><span class="item-role">빛 정리</span></div>
+        <h3 class="item-name">데스크 조명</h3>
+        <p class="item-why">천장 불 대신 손 닿는 곳만 밝히는 책상 스탠드.</p>
+        <div class="item-foot"><span class="item-price" style="color:#9A8870">가격 확인 전</span><span class="btn-buy soon">발급 예정</span></div>
+      </article>
+      <article class="item">
+        <div class="item-top"><span class="item-no">3</span><span class="item-role">등 뒤 가리기</span></div>
+        <h3 class="item-name">접이식 파티션</h3>
+        <p class="item-why">책상을 못 옮길 때 등 뒤 시선만 나눠 주는 가림막.</p>
+        <div class="item-foot"><span class="item-price" style="color:#9A8870">가격 확인 전</span><span class="btn-buy soon">발급 예정</span></div>
+      </article>
+    </div>
+    <p class="fine">추천템 후보는 제작 과정에서 바뀔 수 있어요. 링크가 발급되면 이 카드에 연결돼요.</p>
+  </section>
+
+  <!-- ═══════════════ EP.03 소파 ═══════════════ -->
+  <section class="panel" id="panel-ep03" role="tabpanel" aria-labelledby="tab-ep03" data-panel="ep03" hidden>
+    <div class="ep-head">
+      <div>
+        <p class="eyebrow">EP.03 · 거실 · 소파</p>
+        <h2 class="ep-title">현관 열자마자 소파가 보이나요?</h2>
+      </div>
+      <span class="pill wip">제작 중</span>
+    </div>
+
+    <div class="card">
+      <h3 class="card-title">현관에서 소파가 정면으로 보이면?</h3>
+      <p class="card-sub">영상·3D 투시도·추천템 링크는 완성되는 대로 이 자리에 연결돼요.</p>
+      <div class="wire" style="margin-top:12px">
+        <div class="wire-box x"><span class="wchip">X</span><span class="wmark">✕</span><span class="wt">현관 정면 오픈</span><span class="ws">3D 투시도 자리<br>제작 중</span></div>
+        <div class="wire-box o"><span class="wchip">O</span><span class="wmark">✓</span><span class="wt">벽 등지고 대각선</span><span class="ws">3D 투시도 자리<br>제작 중</span></div>
+      </div>
+      <ul class="rowlist">
+        <li class="x"><span class="rmark" aria-hidden="true">✕</span><div><b>현관 정면 오픈</b><span>현관 문을 열면 소파 정면이 바로 보이고, 출입 동선이 소파 앞을 가로질러요.</span></div></li>
+        <li class="o"><span class="rmark" aria-hidden="true">✓</span><div><b>벽 등지고 대각선</b><span>소파 등은 벽에 붙이고, 앉았을 때 현관이 대각선 시야에 들어오는 자리예요.</span></div></li>
+      </ul>
+    </div>
+
+    <div class="card chk-card">
+      <div class="chk-head">
+        <h3 class="card-title">우리 집 소파 배치 체크리스트</h3>
+        <span class="chk-count"><b data-count>0</b> / 4</span>
+      </div>
+      <div class="progress" aria-hidden="true"><i data-bar></i></div>
+      <div class="checklist" data-key="ep03">
+        <button class="chk" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="txt">소파 등이 벽에 붙어 있나요?</span></button>
+        <button class="chk" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="txt">현관 문을 열었을 때 소파 정면이 바로 보이지 않나요?</span></button>
+        <button class="chk" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="txt">앉았을 때 현관이 대각선 시야에 들어오나요?</span></button>
+        <button class="chk" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="txt">현관에서 거실로 가는 동선이 소파 앞을 가로지르지 않나요?</span></button>
+      </div>
+      <p class="chk-hint">체크한 내용은 이 기기에 자동 저장돼요.</p>
+    </div>
+
+    <div class="sec-label">EP.03 추천템 후보 3종 <small>링크 발급 예정</small></div>
+    <div class="shop">
+      <article class="item">
+        <div class="item-top"><span class="item-no">1</span><span class="item-role">공간 구분</span></div>
+        <h3 class="item-name">거실 러그</h3>
+        <p class="item-why">소파 앞에 두어 거실 영역을 구분해 주는 러그.</p>
+        <div class="item-foot"><span class="item-price" style="color:#9A8870">가격 확인 전</span><span class="btn-buy soon">발급 예정</span></div>
+      </article>
+      <article class="item">
+        <div class="item-top"><span class="item-no">2</span><span class="item-role">동선 비우기</span></div>
+        <h3 class="item-name">사이드 테이블</h3>
+        <p class="item-why">소파 옆에 붙여 동선을 막지 않고 잔을 내려놓는 작은 테이블.</p>
+        <div class="item-foot"><span class="item-price" style="color:#9A8870">가격 확인 전</span><span class="btn-buy soon">발급 예정</span></div>
+      </article>
+      <article class="item">
+        <div class="item-top"><span class="item-no">3</span><span class="item-role">분위기 정돈</span></div>
+        <h3 class="item-name">간접조명</h3>
+        <p class="item-why">천장 불 대신 벽·바닥을 은은하게 밝히는 스탠드 조명.</p>
+        <div class="item-foot"><span class="item-price" style="color:#9A8870">가격 확인 전</span><span class="btn-buy soon">발급 예정</span></div>
+      </article>
+    </div>
+    <p class="fine">추천템 후보는 제작 과정에서 바뀔 수 있어요. 링크가 발급되면 이 카드에 연결돼요.</p>
+  </section>
+
+  <!-- ═══════════════ EP.04 거울 ═══════════════ -->
+  <section class="panel" id="panel-ep04" role="tabpanel" aria-labelledby="tab-ep04" data-panel="ep04" hidden>
+    <div class="ep-head">
+      <div>
+        <p class="eyebrow">EP.04 · 침실 · 거울</p>
+        <h2 class="ep-title">자다가 거울이랑 눈 마주치나요?</h2>
+      </div>
+      <span class="pill wip">제작 중</span>
+    </div>
+
+    <div class="card">
+      <h3 class="card-title">거울, 침대랑 마주 보고 있나요?</h3>
+      <p class="card-sub">영상·3D 투시도·추천템 링크는 완성되는 대로 이 자리에 연결돼요.</p>
+      <div class="wire" style="margin-top:12px">
+        <div class="wire-box x"><span class="wchip">X</span><span class="wmark">✕</span><span class="wt">침대 정면 거울</span><span class="ws">3D 투시도 자리<br>제작 중</span></div>
+        <div class="wire-box o"><span class="wchip">O</span><span class="wmark">✓</span><span class="wt">직각 · 옆 벽</span><span class="ws">3D 투시도 자리<br>제작 중</span></div>
+      </div>
+      <ul class="rowlist">
+        <li class="x"><span class="rmark" aria-hidden="true">✕</span><div><b>침대 정면 거울</b><span>전신거울·화장대 거울이 침대 정면에 서 있으면 누웠을 때 시선이 정면으로 부딪혀요.</span></div></li>
+        <li class="o"><span class="rmark" aria-hidden="true">✓</span><div><b>직각 · 옆 벽</b><span>거울을 침대와 직각이거나 옆 벽으로 돌려, 누운 자리에서 정면으로 보이지 않게 해요.</span></div></li>
+      </ul>
+    </div>
+
+    <div class="card chk-card">
+      <div class="chk-head">
+        <h3 class="card-title">우리 집 거울 배치 체크리스트</h3>
+        <span class="chk-count"><b data-count>0</b> / 4</span>
+      </div>
+      <div class="progress" aria-hidden="true"><i data-bar></i></div>
+      <div class="checklist" data-key="ep04">
+        <button class="chk" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="txt">거울이 침대 정면에 마주 보지 않나요?</span></button>
+        <button class="chk" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="txt">거울을 침대와 직각 또는 옆 벽으로 돌렸나요?</span></button>
+        <button class="chk" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="txt">화장대·수납장 거울도 침대를 향하지 않나요?</span></button>
+        <button class="chk" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="txt">밤에 거울이 신경 쓰이면 커튼·문으로 가릴 수 있나요?</span></button>
+      </div>
+      <p class="chk-hint">체크한 내용은 이 기기에 자동 저장돼요.</p>
+    </div>
+
+    <div class="sec-label">EP.04 추천템 후보 3종 <small>링크 발급 예정</small></div>
+    <div class="shop">
+      <article class="item">
+        <div class="item-top"><span class="item-no">1</span><span class="item-role">각도 돌리기</span></div>
+        <h3 class="item-name">회전형 전신거울</h3>
+        <p class="item-why">침대와 직각으로 돌려 세울 수 있는 접이식·회전형 거울.</p>
+        <div class="item-foot"><span class="item-price" style="color:#9A8870">가격 확인 전</span><span class="btn-buy soon">발급 예정</span></div>
+      </article>
+      <article class="item">
+        <div class="item-top"><span class="item-no">2</span><span class="item-role">가리기</span></div>
+        <h3 class="item-name">가림 커튼</h3>
+        <p class="item-why">거울을 못 돌릴 때 밤에만 덮어 가리는 짧은 커튼.</p>
+        <div class="item-foot"><span class="item-price" style="color:#9A8870">가격 확인 전</span><span class="btn-buy soon">발급 예정</span></div>
+      </article>
+      <article class="item">
+        <div class="item-top"><span class="item-no">3</span><span class="item-role">수납 정리</span></div>
+        <h3 class="item-name">수납 선반</h3>
+        <p class="item-why">거울 옆 화장품·소품을 정리해 시선을 분산하는 선반.</p>
+        <div class="item-foot"><span class="item-price" style="color:#9A8870">가격 확인 전</span><span class="btn-buy soon">발급 예정</span></div>
+      </article>
+    </div>
+    <p class="fine">추천템 후보는 제작 과정에서 바뀔 수 있어요. 링크가 발급되면 이 카드에 연결돼요.</p>
+  </section>
+  </main>
+
+  <footer class="footer">
+    <a class="f-brand" href="https://www.instagram.com/pung_su__112/" target="_blank" rel="noopener noreferrer">
+      <img src="img/profile.jpg" width="24" height="24" alt="">
+      <span>@pung_su__112 · 인스타그램에서 보기 ↗</span>
+    </a>
+    <p class="strong">풍수는 전통적인 공간 해석이며 수면·집중·운의 변화를 보장하지 않습니다.</p>
+    <p>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    <p class="copy">© 풍수인테리어 노트</p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ── 탭 전환 ── */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"][data-tab]'));
+  var panels = Array.prototype.slice.call(document.querySelectorAll('[role="tabpanel"][data-panel]'));
+
+  function activate(id){
+    var found = false;
+    tabs.forEach(function(t){
+      var on = t.getAttribute('data-tab') === id;
+      if(on) found = true;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+    });
+    if(!found) return false;
+    panels.forEach(function(p){
+      if(p.getAttribute('data-panel') === id){ p.hidden = false; }
+      else { p.hidden = true; }
+    });
+    try{
+      if(history.replaceState){ history.replaceState(null, '', '#' + id); }
+      else { location.hash = id; }
+    }catch(e){}
+    return true;
+  }
+
+  tabs.forEach(function(t, i){
+    t.addEventListener('click', function(){ activate(t.getAttribute('data-tab')); });
+    t.addEventListener('keydown', function(e){
+      var next = null;
+      if(e.key === 'ArrowRight') next = tabs[(i + 1) % tabs.length];
+      else if(e.key === 'ArrowLeft') next = tabs[(i - 1 + tabs.length) % tabs.length];
+      else if(e.key === 'Home') next = tabs[0];
+      else if(e.key === 'End') next = tabs[tabs.length - 1];
+      if(next){
+        e.preventDefault();
+        next.focus();
+        activate(next.getAttribute('data-tab'));
+      }
+    });
+  });
+
+  var initial = (location.hash || '').replace('#', '');
+  if(initial && document.querySelector('[data-panel="' + initial + '"]')){ activate(initial); }
+
+  /* ── X / O 비교 토글 ── */
+  Array.prototype.slice.call(document.querySelectorAll('[data-compare]')).forEach(function(cmp){
+    var btns = Array.prototype.slice.call(cmp.querySelectorAll('.seg-btn'));
+    var stage = cmp.querySelector('.cmp-stage');
+    var caps = Array.prototype.slice.call(cmp.querySelectorAll('.cmp-cap'));
+    function setView(v){
+      btns.forEach(function(b){ b.setAttribute('aria-selected', b.getAttribute('data-view') === v ? 'true' : 'false'); });
+      if(stage) stage.setAttribute('data-view', v);
+      caps.forEach(function(c){ c.hidden = c.getAttribute('data-cap') !== v; });
+    }
+    btns.forEach(function(b){
+      b.addEventListener('click', function(){ setView(b.getAttribute('data-view')); });
+    });
+  });
+
+  /* ── 체크리스트 (localStorage 저장) ── */
+  var STORE_PREFIX = 'pungsu_hub_v1_';
+  function loadState(key){
+    try{
+      var raw = localStorage.getItem(STORE_PREFIX + key);
+      if(!raw) return {};
+      var obj = JSON.parse(raw);
+      return (obj && typeof obj === 'object') ? obj : {};
+    }catch(e){ return {}; }
+  }
+  function saveState(key, state){
+    try{ localStorage.setItem(STORE_PREFIX + key, JSON.stringify(state)); }catch(e){}
+  }
+
+  Array.prototype.slice.call(document.querySelectorAll('.checklist')).forEach(function(list){
+    var key = list.getAttribute('data-key');
+    var items = Array.prototype.slice.call(list.querySelectorAll('.chk'));
+    var card = list.closest ? list.closest('.chk-card') : list.parentNode;
+    var countEl = card ? card.querySelector('[data-count]') : null;
+    var barEl = card ? card.querySelector('[data-bar]') : null;
+    var state = loadState(key);
+
+    function render(){
+      var n = 0;
+      items.forEach(function(it, idx){
+        var on = !!state['i' + idx];
+        it.setAttribute('aria-pressed', on ? 'true' : 'false');
+        if(on) n++;
+      });
+      if(countEl) countEl.textContent = String(n);
+      if(barEl) barEl.style.width = (items.length ? Math.round(n / items.length * 100) : 0) + '%';
+    }
+
+    items.forEach(function(it, idx){
+      it.addEventListener('click', function(){
+        state['i' + idx] = !state['i' + idx];
+        render();
+        saveState(key, state);
+      });
+    });
+    render();
+  });
+})();
+</script>
+</body>
+</html>
