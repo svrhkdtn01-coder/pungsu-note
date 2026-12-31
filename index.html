@@ -415,13 +415,13 @@ a{color:inherit}
       <span class="ep">EP.01</span><span class="nm">침대</span><span class="st">완성본</span>
     </button>
     <button class="tab" id="tab-ep02" role="tab" aria-selected="false" aria-controls="panel-ep02" data-tab="ep02" type="button" tabindex="-1">
-      <span class="ep">EP.02</span><span class="nm">책상</span><span class="st">제작 중</span>
+      <span class="ep">EP.02</span><span class="nm">책상</span><span class="st">완성본</span>
     </button>
     <button class="tab" id="tab-ep03" role="tab" aria-selected="false" aria-controls="panel-ep03" data-tab="ep03" type="button" tabindex="-1">
-      <span class="ep">EP.03</span><span class="nm">소파</span><span class="st">제작 중</span>
+      <span class="ep">EP.03</span><span class="nm">소파</span><span class="st">완성본</span>
     </button>
     <button class="tab" id="tab-ep04" role="tab" aria-selected="false" aria-controls="panel-ep04" data-tab="ep04" type="button" tabindex="-1">
-      <span class="ep">EP.04</span><span class="nm">거울</span><span class="st">제작 중</span>
+      <span class="ep">EP.04</span><span class="nm">거울</span><span class="st">완성본</span>
     </button>
   </nav>
 
@@ -536,20 +536,47 @@ a{color:inherit}
         <p class="eyebrow">EP.02 · 서재 · 책상</p>
         <h2 class="ep-title">책상, 문을 등지고 앉나요?</h2>
       </div>
-      <span class="pill wip">제작 중</span>
+      <span class="pill done">✓ 완성본</span>
     </div>
 
-    <div class="card">
-      <h3 class="card-title">책상 뒤가 문이면, 집중이 안 되는 이유</h3>
-      <p class="card-sub">영상·3D 투시도·추천템 링크는 완성되는 대로 이 자리에 연결돼요.</p>
-      <div class="wire" style="margin-top:12px">
-        <div class="wire-box x"><span class="wchip">X</span><span class="wmark">✕</span><span class="wt">문 등짐</span><span class="ws">3D 투시도 자리<br>제작 중</span></div>
-        <div class="wire-box o"><span class="wchip">O</span><span class="wmark">✓</span><span class="wt">벽 등짐 · 문 시야</span><span class="ws">3D 투시도 자리<br>제작 중</span></div>
+    <figure class="hook">
+      <img src="img/ep02_hook.jpg" width="720" height="1280" alt="문을 열고 본 서재 — 책상에 앉으면 등 뒤가 열린 출입문">
+      <div class="hook-top">
+        <span class="hook-chip ghost">풍수인테리어 노트 · EP.02</span>
       </div>
-      <ul class="rowlist">
-        <li class="x"><span class="rmark" aria-hidden="true">✕</span><div><b>문 등짐 — 책상 뒤가 방문</b><span>등 뒤가 문이거나 빈 공간이면 시선과 출입 동선이 등 뒤로 지나가요.</span></div></li>
-        <li class="o"><span class="rmark" aria-hidden="true">✓</span><div><b>벽 등짐 · 문 시야 확보</b><span>벽을 등지고 앉아, 고개만 돌리면 문이 시야에 들어오는 자리예요.</span></div></li>
-      </ul>
+      <figcaption class="hook-cap">
+        <h2>책상, 문 등지고<br>앉고 있나요?</h2>
+        <p>등 뒤가 문 vs 벽 등지고 대각선 · 3D 투시도로 비교</p>
+      </figcaption>
+    </figure>
+
+    <div class="card compare" data-compare>
+      <h3 class="card-title">✕ vs ✓ 배치, 어느 쪽인가요?</h3>
+      <p class="card-sub">버튼을 눌러 두 배치를 바꿔 볼 수 있어요.</p>
+
+      <div class="seg" role="tablist" aria-label="책상 배치 비교 선택" style="margin-top:12px">
+        <button class="seg-btn x" role="tab" type="button" data-view="x" aria-selected="true"><span class="mark">✕</span>문 등진 책상</button>
+        <button class="seg-btn o" role="tab" type="button" data-view="o" aria-selected="false"><span class="mark">✓</span>벽 등지고 대각선</button>
+      </div>
+
+      <div class="cmp-stage" data-view="x">
+        <span class="cmp-tag x">✕ 나쁜 배치</span>
+        <span class="cmp-tag o">✓ 좋은 배치</span>
+        <img class="cmp-img x" src="img/ep02_desk_x.jpg" width="720" height="988" alt="3D 투시도 — 책상 뒤가 열린 출입문인 배치">
+        <img class="cmp-img o" src="img/ep02_desk_o.jpg" width="720" height="872" alt="3D 투시도 — 벽을 등지고 문이 대각선 시야에 들어오는 책상 배치">
+      </div>
+
+      <div class="cmp-cap x" data-cap="x">
+        <span class="k">✕ 문을 등진 책상</span>
+        <p class="t">등 뒤가 뻥 뚫린 자리</p>
+        <p class="d">앉으면 등 뒤가 열린 출입문이에요. 등 뒤로 소리·시선·출입 동선이 그대로 지나가요. 풍수에서는 피하라고 말하는 자리예요.</p>
+      </div>
+      <div class="cmp-cap o" data-cap="o" hidden>
+        <span class="k">✓ 벽 등지고 대각선</span>
+        <p class="t">의자 뒤는 벽, 문은 대각선 시야</p>
+        <p class="d">벽을 등지고 앉으면 등 뒤가 든든하고, 앉아서 문이 보여요. 등 뒤 동선이 없어 돌아볼 일이 줄어요.</p>
+      </div>
+      <p class="cmp-note">※ 두 투시도는 배치를 설명하기 위한 예시 이미지로, 실제 방 구조와 가구는 달라요.</p>
     </div>
 
     <div class="card chk-card">
@@ -567,28 +594,42 @@ a{color:inherit}
       <p class="chk-hint">체크한 내용은 이 기기에 자동 저장돼요.</p>
     </div>
 
-    <div class="sec-label">EP.02 추천템 후보 3종 <small>링크 발급 예정</small></div>
+    <div class="sec-label">EP.02 추천템 3종 <small>눈높이 · 빛 · 등 뒤 가리기</small></div>
     <div class="shop">
       <article class="item">
         <div class="item-top"><span class="item-no">1</span><span class="item-role">눈높이 맞추기</span></div>
-        <h3 class="item-name">모니터 받침대</h3>
-        <p class="item-why">화면을 눈높이에 맞춰 목을 덜 숙이게 하는 받침대.</p>
-        <div class="item-foot"><span class="item-price" style="color:#9A8870">가격 확인 전</span><span class="btn-buy soon">발급 예정</span></div>
+        <h3 class="item-name">레토 높이 15cm 우드 메탈 모니터 받침대 LMS-PB10, 블랙, 1개</h3>
+        <p class="item-why">화면을 눈높이에 맞춰 목을 덜 숙이게 하는 15cm 원목·메탈 받침대.</p>
+        <div class="item-foot">
+          <span class="item-price">12,900<small>원</small></span>
+          <a class="btn-buy" href="https://link.coupang.com/a/jVgm4aL7zU" target="_blank" rel="noopener noreferrer">쿠팡에서 보기 <span aria-hidden="true">→</span></a>
+        </div>
       </article>
       <article class="item">
         <div class="item-top"><span class="item-no">2</span><span class="item-role">빛 정리</span></div>
-        <h3 class="item-name">데스크 조명</h3>
-        <p class="item-why">천장 불 대신 손 닿는 곳만 밝히는 책상 스탠드.</p>
-        <div class="item-foot"><span class="item-price" style="color:#9A8870">가격 확인 전</span><span class="btn-buy soon">발급 예정</span></div>
+        <h3 class="item-name">Airwit 책상 스탠드 조명 LED 무단계 밝기조절 눈보호 독서등, 블랙</h3>
+        <p class="item-why">천장 불 대신 손 닿는 곳만 밝히고, 밝기를 단계 없이 조절하는 책상 스탠드.</p>
+        <div class="item-foot">
+          <span class="item-price">17,810<small>원</small></span>
+          <a class="btn-buy" href="https://link.coupang.com/a/jVgoPCg9Ya" target="_blank" rel="noopener noreferrer">쿠팡에서 보기 <span aria-hidden="true">→</span></a>
+        </div>
       </article>
       <article class="item">
         <div class="item-top"><span class="item-no">3</span><span class="item-role">등 뒤 가리기</span></div>
-        <h3 class="item-name">접이식 파티션</h3>
-        <p class="item-why">책상을 못 옮길 때 등 뒤 시선만 나눠 주는 가림막.</p>
-        <div class="item-foot"><span class="item-price" style="color:#9A8870">가격 확인 전</span><span class="btn-buy soon">발급 예정</span></div>
+        <h3 class="item-name">리빙앤굿즈 3단 무타공 접이식 가림막 파티션 260×180, 블랙</h3>
+        <p class="item-why">책상을 못 옮길 때 등 뒤 시선만 나눠 주는 접이식 파티션.</p>
+        <div class="item-foot">
+          <span class="item-price">68,900<small>원</small></span>
+          <a class="btn-buy" href="https://link.coupang.com/a/jVgp3xnCJU" target="_blank" rel="noopener noreferrer">쿠팡에서 보기 <span aria-hidden="true">→</span></a>
+        </div>
       </article>
     </div>
-    <p class="fine">추천템 후보는 제작 과정에서 바뀔 수 있어요. 링크가 발급되면 이 카드에 연결돼요.</p>
+    <p class="fine">가격은 변동될 수 있어요(12/31 기준).</p>
+    <p class="fine"><strong>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong></p>
+
+    <div style="margin-top:16px">
+      <div class="soon-banner"><span class="dot" aria-hidden="true"></span><span>릴스 <b>EP.02 · 책상</b>은 업로드 후 이 자리에 원본 릴스 링크로 연결돼요. (업로드 예정 12/31 저녁)</span></div>
+    </div>
   </section>
 
   <!-- ═══════════════ EP.03 소파 ═══════════════ -->
@@ -598,20 +639,47 @@ a{color:inherit}
         <p class="eyebrow">EP.03 · 거실 · 소파</p>
         <h2 class="ep-title">현관 열자마자 소파가 보이나요?</h2>
       </div>
-      <span class="pill wip">제작 중</span>
+      <span class="pill done">✓ 완성본</span>
     </div>
 
-    <div class="card">
-      <h3 class="card-title">현관에서 소파가 정면으로 보이면?</h3>
-      <p class="card-sub">영상·3D 투시도·추천템 링크는 완성되는 대로 이 자리에 연결돼요.</p>
-      <div class="wire" style="margin-top:12px">
-        <div class="wire-box x"><span class="wchip">X</span><span class="wmark">✕</span><span class="wt">현관 정면 오픈</span><span class="ws">3D 투시도 자리<br>제작 중</span></div>
-        <div class="wire-box o"><span class="wchip">O</span><span class="wmark">✓</span><span class="wt">벽 등지고 대각선</span><span class="ws">3D 투시도 자리<br>제작 중</span></div>
+    <figure class="hook">
+      <img src="img/ep03_hook.jpg" width="720" height="1280" alt="현관문을 열고 들어온 시점 — 정면에 소파가 그대로 보이는 거실">
+      <div class="hook-top">
+        <span class="hook-chip ghost">풍수인테리어 노트 · EP.03</span>
       </div>
-      <ul class="rowlist">
-        <li class="x"><span class="rmark" aria-hidden="true">✕</span><div><b>현관 정면 오픈</b><span>현관 문을 열면 소파 정면이 바로 보이고, 출입 동선이 소파 앞을 가로질러요.</span></div></li>
-        <li class="o"><span class="rmark" aria-hidden="true">✓</span><div><b>벽 등지고 대각선</b><span>소파 등은 벽에 붙이고, 앉았을 때 현관이 대각선 시야에 들어오는 자리예요.</span></div></li>
-      </ul>
+      <figcaption class="hook-cap">
+        <h2>소파, 현관에서<br>바로 보이나요?</h2>
+        <p>현관 정면 vs 벽 등지고 대각선 · 3D 투시도로 비교</p>
+      </figcaption>
+    </figure>
+
+    <div class="card compare" data-compare>
+      <h3 class="card-title">✕ vs ✓ 배치, 어느 쪽인가요?</h3>
+      <p class="card-sub">버튼을 눌러 두 배치를 바꿔 볼 수 있어요.</p>
+
+      <div class="seg" role="tablist" aria-label="소파 배치 비교 선택" style="margin-top:12px">
+        <button class="seg-btn x" role="tab" type="button" data-view="x" aria-selected="true"><span class="mark">✕</span>현관에서 바로 보이는 소파</button>
+        <button class="seg-btn o" role="tab" type="button" data-view="o" aria-selected="false"><span class="mark">✓</span>벽 등지고 대각선</button>
+      </div>
+
+      <div class="cmp-stage" data-view="x">
+        <span class="cmp-tag x">✕ 나쁜 배치</span>
+        <span class="cmp-tag o">✓ 좋은 배치</span>
+        <img class="cmp-img x" src="img/ep03_sofa_x.jpg" width="720" height="953" alt="3D 투시도 — 현관에서 들어오면 소파가 바로 보이고 등받이 뒤로 출입 동선이 지나는 배치">
+        <img class="cmp-img o" src="img/ep03_sofa_o.jpg" width="720" height="847" alt="3D 투시도 — 소파 등받이를 벽에 붙이고 현관이 대각선으로 보이는 배치">
+      </div>
+
+      <div class="cmp-cap x" data-cap="x">
+        <span class="k">✕ 현관에서 바로 보이는 소파</span>
+        <p class="t">등받이 뒤가 그대로 출입 동선</p>
+        <p class="d">현관을 열면 소파가 바로 보여요. 등받이 뒤로 출입 동선이 그대로 지나가서, 풍수에서는 등 뒤 출입문을 피하라고 봐요.</p>
+      </div>
+      <div class="cmp-cap o" data-cap="o" hidden>
+        <span class="k">✓ 벽 등지고 대각선</span>
+        <p class="t">등받이는 벽, 현관은 대각선에</p>
+        <p class="d">소파 등받이를 벽에 붙이고 현관은 대각선으로 보이게. 등 뒤 동선이 없어 앉아 있기 편해요.</p>
+      </div>
+      <p class="cmp-note">※ 두 투시도는 배치를 설명하기 위한 예시 이미지로, 실제 방 구조와 가구는 달라요.</p>
     </div>
 
     <div class="card chk-card">
@@ -629,28 +697,42 @@ a{color:inherit}
       <p class="chk-hint">체크한 내용은 이 기기에 자동 저장돼요.</p>
     </div>
 
-    <div class="sec-label">EP.03 추천템 후보 3종 <small>링크 발급 예정</small></div>
+    <div class="sec-label">EP.03 추천템 3종 <small>공간 구분 · 동선 비우기 · 분위기 정돈</small></div>
     <div class="shop">
       <article class="item">
         <div class="item-top"><span class="item-no">1</span><span class="item-role">공간 구분</span></div>
-        <h3 class="item-name">거실 러그</h3>
-        <p class="item-why">소파 앞에 두어 거실 영역을 구분해 주는 러그.</p>
-        <div class="item-foot"><span class="item-price" style="color:#9A8870">가격 확인 전</span><span class="btn-buy soon">발급 예정</span></div>
+        <h3 class="item-name">바이빔 워셔블 웨이비 라인 쉐입 비정형 단모 거실 러그</h3>
+        <p class="item-why">소파 앞에 두어 거실 영역을 구분해 주고, 세탁기 세탁이 되는 단모 러그.</p>
+        <div class="item-foot">
+          <span class="item-price">26,910<small>원</small></span>
+          <a class="btn-buy" href="https://link.coupang.com/a/jVgrmYgLls" target="_blank" rel="noopener noreferrer">쿠팡에서 보기 <span aria-hidden="true">→</span></a>
+        </div>
       </article>
       <article class="item">
         <div class="item-top"><span class="item-no">2</span><span class="item-role">동선 비우기</span></div>
-        <h3 class="item-name">사이드 테이블</h3>
-        <p class="item-why">소파 옆에 붙여 동선을 막지 않고 잔을 내려놓는 작은 테이블.</p>
-        <div class="item-foot"><span class="item-price" style="color:#9A8870">가격 확인 전</span><span class="btn-buy soon">발급 예정</span></div>
+        <h3 class="item-name">아이코닉하우스 플레인 원목 사이드테이블, 월넛</h3>
+        <p class="item-why">소파 옆에 붙여 동선을 막지 않고 잔을 내려놓는 원목 테이블.</p>
+        <div class="item-foot">
+          <span class="item-price">32,800<small>원</small></span>
+          <a class="btn-buy" href="https://link.coupang.com/a/jVgsPwjCiO" target="_blank" rel="noopener noreferrer">쿠팡에서 보기 <span aria-hidden="true">→</span></a>
+        </div>
       </article>
       <article class="item">
         <div class="item-top"><span class="item-no">3</span><span class="item-role">분위기 정돈</span></div>
-        <h3 class="item-name">간접조명</h3>
-        <p class="item-why">천장 불 대신 벽·바닥을 은은하게 밝히는 스탠드 조명.</p>
-        <div class="item-foot"><span class="item-price" style="color:#9A8870">가격 확인 전</span><span class="btn-buy soon">발급 예정</span></div>
+        <h3 class="item-name">Flyaiku LED 플로어 장스탠드 3색모드 밝기조절 무드등, 블랙</h3>
+        <p class="item-why">천장 불 대신 벽·바닥을 은은하게 밝히는 장스탠드 조명.</p>
+        <div class="item-foot">
+          <span class="item-price">11,900<small>원</small></span>
+          <a class="btn-buy" href="https://link.coupang.com/a/jVguAFXclM" target="_blank" rel="noopener noreferrer">쿠팡에서 보기 <span aria-hidden="true">→</span></a>
+        </div>
       </article>
     </div>
-    <p class="fine">추천템 후보는 제작 과정에서 바뀔 수 있어요. 링크가 발급되면 이 카드에 연결돼요.</p>
+    <p class="fine">가격은 변동될 수 있어요(12/31 기준).</p>
+    <p class="fine"><strong>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong></p>
+
+    <div style="margin-top:16px">
+      <div class="soon-banner"><span class="dot" aria-hidden="true"></span><span>릴스 <b>EP.03 · 소파</b>는 업로드 후 이 자리에 원본 릴스 링크로 연결돼요. (업로드 예정 1/1 저녁)</span></div>
+    </div>
   </section>
 
   <!-- ═══════════════ EP.04 거울 ═══════════════ -->
@@ -660,20 +742,47 @@ a{color:inherit}
         <p class="eyebrow">EP.04 · 침실 · 거울</p>
         <h2 class="ep-title">자다가 거울이랑 눈 마주치나요?</h2>
       </div>
-      <span class="pill wip">제작 중</span>
+      <span class="pill done">✓ 완성본</span>
     </div>
 
-    <div class="card">
-      <h3 class="card-title">거울, 침대랑 마주 보고 있나요?</h3>
-      <p class="card-sub">영상·3D 투시도·추천템 링크는 완성되는 대로 이 자리에 연결돼요.</p>
-      <div class="wire" style="margin-top:12px">
-        <div class="wire-box x"><span class="wchip">X</span><span class="wmark">✕</span><span class="wt">침대 정면 거울</span><span class="ws">3D 투시도 자리<br>제작 중</span></div>
-        <div class="wire-box o"><span class="wchip">O</span><span class="wmark">✓</span><span class="wt">직각 · 옆 벽</span><span class="ws">3D 투시도 자리<br>제작 중</span></div>
+    <figure class="hook">
+      <img src="img/ep04_hook.jpg" width="720" height="1280" alt="침대에 앉아 본 시점 — 정면 벽 전신거울이 침대를 그대로 비추는 침실">
+      <div class="hook-top">
+        <span class="hook-chip ghost">풍수인테리어 노트 · EP.04</span>
       </div>
-      <ul class="rowlist">
-        <li class="x"><span class="rmark" aria-hidden="true">✕</span><div><b>침대 정면 거울</b><span>전신거울·화장대 거울이 침대 정면에 서 있으면 누웠을 때 시선이 정면으로 부딪혀요.</span></div></li>
-        <li class="o"><span class="rmark" aria-hidden="true">✓</span><div><b>직각 · 옆 벽</b><span>거울을 침대와 직각이거나 옆 벽으로 돌려, 누운 자리에서 정면으로 보이지 않게 해요.</span></div></li>
-      </ul>
+      <figcaption class="hook-cap">
+        <h2>거울, 침대랑<br>마주 보나요?</h2>
+        <p>침대 정면 거울 vs 머리맡 옆으로 · 3D 투시도로 비교</p>
+      </figcaption>
+    </figure>
+
+    <div class="card compare" data-compare>
+      <h3 class="card-title">✕ vs ✓ 배치, 어느 쪽인가요?</h3>
+      <p class="card-sub">버튼을 눌러 두 배치를 바꿔 볼 수 있어요.</p>
+
+      <div class="seg" role="tablist" aria-label="거울 배치 비교 선택" style="margin-top:12px">
+        <button class="seg-btn x" role="tab" type="button" data-view="x" aria-selected="true"><span class="mark">✕</span>침대 정면 거울</button>
+        <button class="seg-btn o" role="tab" type="button" data-view="o" aria-selected="false"><span class="mark">✓</span>머리맡 옆에</button>
+      </div>
+
+      <div class="cmp-stage" data-view="x">
+        <span class="cmp-tag x">✕ 나쁜 배치</span>
+        <span class="cmp-tag o">✓ 좋은 배치</span>
+        <img class="cmp-img x" src="img/ep04_mirror_x.jpg" width="720" height="907" alt="3D 투시도 — 전신거울과 화장대 거울이 침대 정면을 비추는 배치">
+        <img class="cmp-img o" src="img/ep04_mirror_o.jpg" width="720" height="879" alt="3D 투시도 — 거울을 머리맡 옆 같은 벽으로 옮겨 침대 정면을 향하지 않는 배치">
+      </div>
+
+      <div class="cmp-cap x" data-cap="x">
+        <span class="k">✕ 침대 정면 거울</span>
+        <p class="t">누우면 거울이 정면으로 보여요</p>
+        <p class="d">전신거울·화장대 거울이 침대 정면에 서 있으면 누웠을 때 시선이 정면으로 부딪혀요. 풍수에서는 경살이라 말하는 자리예요.</p>
+      </div>
+      <div class="cmp-cap o" data-cap="o" hidden>
+        <span class="k">✓ 머리맡 옆에</span>
+        <p class="t">거울을 머리맡 옆으로 빼면 정면으로 안 보여요</p>
+        <p class="d">거울이 침대를 정면으로 향하지 않으면 누운 자리에서 시선이 부딪히지 않아요. 정면 반사만 피해도 한결 편해요.</p>
+      </div>
+      <p class="cmp-note">※ 두 투시도는 배치를 설명하기 위한 예시 이미지로, 실제 방 구조와 가구는 달라요.</p>
     </div>
 
     <div class="card chk-card">
@@ -684,35 +793,49 @@ a{color:inherit}
       <div class="progress" aria-hidden="true"><i data-bar></i></div>
       <div class="checklist" data-key="ep04">
         <button class="chk" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="txt">거울이 침대 정면에 마주 보지 않나요?</span></button>
-        <button class="chk" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="txt">거울을 침대와 직각 또는 옆 벽으로 돌렸나요?</span></button>
+        <button class="chk" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="txt">거울을 침대 정면이 아닌 머리맡 옆으로 옮겼나요?</span></button>
         <button class="chk" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="txt">화장대·수납장 거울도 침대를 향하지 않나요?</span></button>
         <button class="chk" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="txt">밤에 거울이 신경 쓰이면 커튼·문으로 가릴 수 있나요?</span></button>
       </div>
       <p class="chk-hint">체크한 내용은 이 기기에 자동 저장돼요.</p>
     </div>
 
-    <div class="sec-label">EP.04 추천템 후보 3종 <small>링크 발급 예정</small></div>
+    <div class="sec-label">EP.04 추천템 3종 <small>각도 돌리기 · 가리기 · 수납 정리</small></div>
     <div class="shop">
       <article class="item">
         <div class="item-top"><span class="item-no">1</span><span class="item-role">각도 돌리기</span></div>
-        <h3 class="item-name">회전형 전신거울</h3>
-        <p class="item-why">침대와 직각으로 돌려 세울 수 있는 접이식·회전형 거울.</p>
-        <div class="item-foot"><span class="item-price" style="color:#9A8870">가격 확인 전</span><span class="btn-buy soon">발급 예정</span></div>
+        <h3 class="item-name">다용도 전신거울 360도 회전형 수납 스탠드옷걸이 스탠드거울 CC369, 원목색</h3>
+        <p class="item-why">머리맡 옆에 두고 360도로 각도를 돌려 세울 수 있는 회전형 전신거울.</p>
+        <div class="item-foot">
+          <span class="item-price">49,700<small>원</small></span>
+          <a class="btn-buy" href="https://link.coupang.com/a/jVgwgCeLam" target="_blank" rel="noopener noreferrer">쿠팡에서 보기 <span aria-hidden="true">→</span></a>
+        </div>
       </article>
       <article class="item">
         <div class="item-top"><span class="item-no">2</span><span class="item-role">가리기</span></div>
-        <h3 class="item-name">가림 커튼</h3>
-        <p class="item-why">거울을 못 돌릴 때 밤에만 덮어 가리는 짧은 커튼.</p>
-        <div class="item-foot"><span class="item-price" style="color:#9A8870">가격 확인 전</span><span class="btn-buy soon">발급 예정</span></div>
+        <h3 class="item-name">륀레브 무타공 붙이는 암막 가리개 커튼 (벨크로)</h3>
+        <p class="item-why">거울을 못 옮길 때 거울 앞을 덮어 가리는 붙이는 가림막 커튼.</p>
+        <div class="item-foot">
+          <span class="item-price">7,890<small>원</small></span>
+          <a class="btn-buy" href="https://link.coupang.com/a/jVgEs0YKsK" target="_blank" rel="noopener noreferrer">쿠팡에서 보기 <span aria-hidden="true">→</span></a>
+        </div>
       </article>
       <article class="item">
         <div class="item-top"><span class="item-no">3</span><span class="item-role">수납 정리</span></div>
-        <h3 class="item-name">수납 선반</h3>
-        <p class="item-why">거울 옆 화장품·소품을 정리해 시선을 분산하는 선반.</p>
-        <div class="item-foot"><span class="item-price" style="color:#9A8870">가격 확인 전</span><span class="btn-buy soon">발급 예정</span></div>
+        <h3 class="item-name">다용도 수납 화장대세트 심플 거울 + 스툴, 화이트</h3>
+        <p class="item-why">거울 옆 화장품·소품을 서랍에 정리하는 수납 화장대 세트.</p>
+        <div class="item-foot">
+          <span class="item-price">54,750<small>원</small></span>
+          <a class="btn-buy" href="https://link.coupang.com/a/jVgFSI7MGG" target="_blank" rel="noopener noreferrer">쿠팡에서 보기 <span aria-hidden="true">→</span></a>
+        </div>
       </article>
     </div>
-    <p class="fine">추천템 후보는 제작 과정에서 바뀔 수 있어요. 링크가 발급되면 이 카드에 연결돼요.</p>
+    <p class="fine">가격은 변동될 수 있어요(12/31 기준).</p>
+    <p class="fine"><strong>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong></p>
+
+    <div style="margin-top:16px">
+      <div class="soon-banner"><span class="dot" aria-hidden="true"></span><span>릴스 <b>EP.04 · 거울</b>은 업로드 후 이 자리에 원본 릴스 링크로 연결돼요. (업로드 예정 1/2 저녁)</span></div>
+    </div>
   </section>
   </main>
 
